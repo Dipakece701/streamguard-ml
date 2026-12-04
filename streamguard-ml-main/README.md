@@ -1,4 +1,4 @@
-# StreamGuard ML — Real-Time Streaming Fraud Detection & Feature Store Pipeline
+# StreamGuard ML - Real-Time Streaming Fraud Detection & Feature Store Pipeline
 
 Production-grade real-time ML scoring pipeline combining **stateful sliding-window streaming feature engineering**, **online/offline feature store parity**, **LightGBM → ONNX Runtime inference**, **champion/shadow model routing**, **Prometheus telemetry**, and **PSI/KS drift detection**.
 
