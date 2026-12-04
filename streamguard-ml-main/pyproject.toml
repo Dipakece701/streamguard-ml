@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streamguard-ml"
+version = "0.1.0"
+description = "Real-Time Streaming ML & Feature Store Pipeline for Fraud Detection"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "numpy>=2.0.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.5.0",
+    "lightgbm>=4.5.0",
+    "onnxruntime>=1.19.0",
+    "skl2onnx>=1.17.0",
+    "onnxmltools>=1.12.0",
+    "scipy>=1.14.0",
+    "prometheus-client>=0.21.0",
+    "redis>=5.2.0",
+    "aiokafka>=0.12.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
